@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robert Paul T. Abuan - Portfolio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #ffffff;
+            padding: 40px 30px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 30px;
+        }
+
+        .section-title {
+            font-size: 1.2rem;
+            color: #1e3c72;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 8px;
+            margin-bottom: 15px;
+            margin-top: 20px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 15px;
+        }
+
+        .info-card {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 4px solid #2a5298;
+        }
+
+        .info-card span {
+            display: block;
+            font-size: 0.85rem;
+            color: #6c757d;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .info-card strong {
+            font-size: 1rem;
+            color: #212529;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .skills-list li {
+            background: #e9ecef;
+            color: #495057;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f1f3f5;
+            font-size: 0.85rem;
+            color: #6c757d;
+        }
+
+        a {
+            color: #2a5298;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Robert Paul T. Abuan</h1>
+            <p>BSIT Student & Aspiring Web and Mobile Developer</p>
+        </header>
+
+        <div class="content">
+            <h2 class="section-title">Personal Details</h2>
+            <div class="info-grid">
+                <div class="info-card">
+                    <span>Age</span>
+                    <strong>16 Years Old</strong>
+                </div>
+                <div class="info-card">
+                    <span>Course & Section</span>
+                    <strong>BSIT 3 WMAD</strong>
+                </div>
+                <div class="info-card">
+                    <span>Location</span>
+                    <strong>Rosario Purok 6, Santiago City, Isabela</strong>
+                </div>
+                <div class="info-card">
+                    <span>Contact Number</span>
+                    <strong><a href="tel:09078108880">09078108880</a></strong>
+                </div>
+            </div>
+
+            <h2 class="section-title">About Me</h2>
+            <p>Hello! I am Robert, an Information Technology student specializing in Web and Mobile Application Development (WMAD). I build responsive web features and application interfaces, expanding my programming knowledge through practical software projects.</p>
+
+        </div>
+
+        <footer>
+            &copy;Website ni robert hihi.
+        </footer>
+    </div>
+
+</body>
+</html>
